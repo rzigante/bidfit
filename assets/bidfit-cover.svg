@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" role="img" aria-labelledby="title desc">
+  <title id="title">Bidfit cover</title>
+  <desc id="desc">A visual identity for a transparent RFP and sales opportunity scoring tool.</desc>
+  <rect width="1200" height="630" fill="#f5f6f1"/>
+  <rect x="75" y="75" width="1050" height="480" rx="28" fill="#ffffff" stroke="#d8ded4" stroke-width="2"/>
+  <rect x="135" y="145" width="780" height="52" rx="10" fill="#dce9f3"/>
+  <rect x="135" y="230" width="650" height="52" rx="10" fill="#dcefe7"/>
+  <rect x="135" y="315" width="470" height="52" rx="10" fill="#f5e8b7"/>
+  <rect x="135" y="400" width="330" height="52" rx="10" fill="#f4dfdc"/>
+  <circle cx="965" cy="170" r="58" fill="#316f9f"/>
+  <circle cx="965" cy="315" r="58" fill="#24745a"/>
+  <circle cx="965" cy="460" r="58" fill="#b2473b"/>
+  <path d="M940 172l18 18 34-42" fill="none" stroke="#ffffff" stroke-width="18" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M930 315h70" stroke="#ffffff" stroke-width="18" stroke-linecap="round"/>
+  <path d="M940 435l50 50M990 435l-50 50" stroke="#ffffff" stroke-width="18" stroke-linecap="round"/>
+  <text x="110" y="545" fill="#11181c" font-family="Inter, Arial, sans-serif" font-size="58" font-weight="700">Bidfit</text>
+  <text x="110" y="592" fill="#617078" font-family="Inter, Arial, sans-serif" font-size="26">CSV scorecards for deciding which RFPs and opportunities to pursue</text>
+</svg>

@@ -1,0 +1,6 @@
+name,client,budget_usd,due_date,strategic_fit,urgency,win_probability,delivery_effort,risk,notes
+Privacy automation rollout,Acme Bank,180000,2026-06-20,5,4,4,2,2,Strong match with existing privacy research and implementation playbooks
+Public sector procurement monitor,City Innovation Office,95000,2026-06-12,4,5,3,3,3,Fast deadline but strategically relevant for B2B tender intelligence
+Generic staff augmentation,Beta Retail,28000,2026-07-08,2,2,2,4,3,Low differentiation and high delivery distraction
+AI research knowledge base,Northstar Labs,125000,2026-06-30,5,3,4,2,2,Good fit for local research indexing and executive synthesis
+Legacy data cleanup,Andes Utilities,76000,2026-07-15,3,3,3,5,4,Potentially useful but scope risk is high
